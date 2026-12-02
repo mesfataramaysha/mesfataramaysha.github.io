@@ -712,8 +712,8 @@
   box-shadow:0 30px 70px -20px rgba(192,38,211,.48)!important;
 }
 .portrait-inner img{
-  filter:grayscale(100%);
-  -webkit-filter:grayscale(100%);
+  filter:none;
+  -webkit-filter:none;
 }
 .ring-1{border-color:rgba(255,255,255,.14)!important}
 .ring-2{border-color:rgba(240,184,75,.27)!important}
